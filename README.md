@@ -1,0 +1,2 @@
+# AppleClicker67
+CookieClickerAppleVersionAlpha0.21
